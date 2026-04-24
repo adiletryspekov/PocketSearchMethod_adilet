@@ -1,0 +1,1 @@
+# PocketSearchMethod_adilet
